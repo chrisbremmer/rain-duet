@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "jam-rain-duet-cd3599b6",
+  "title": "Rain Duet",
+  "platform": "gbc",
+  "status": "development",
+  "supportedHardware": [
+    "Game Boy Color",
+    "ModRetro Chromatic"
+  ],
+  "changelog": "CHANGELOG.md",
+  "documents": [
+    "README.md",
+    "TESTING.md",
+    "STATUS.md"
+  ],
+  "builds": [
+    {
+      "rom": "dist/development/jam-rain-duet-cd3599b6-a.gbc",
+      "sha256": "cd3599b603bec3fff79fe4520c0eb49efb925bde239e467698102d2f08f6bf46",
+      "version": "0.1.0",
+      "channel": "development",
+      "tests": "Verified matching GBDK builds and controller replays in PyBoy and the Cabinet core."
+    }
+  ],
+  "genre": [
+    "Turn-based puzzle"
+  ],
+  "description": "Gates minus SIP land one turn late. Spend your only diversion on a rescue or a perfect bloom.",
+  "controls": [
+    "Up/down raise/lower west",
+    "A/B raise/lower east",
+    "Start sends all rain or retries",
+    "Left/right divert one drop once",
+    "Select for help or title-screen Monsoon"
+  ],
+  "instructions": "Split eight waves. Keep both flowers at 1-5 water. Each landing at 3 earns a star.",
+  "version": "0.1.0",
+  "screenshots": [
+    "cabinet/screenshots/01.png",
+    "cabinet/screenshots/02.png",
+    "cabinet/screenshots/03.png",
+    "cabinet/screenshots/04.png",
+    "cabinet/screenshots/05.png"
+  ],
+  "repository": "https://github.com/chrisbremmer/rain-duet",
+  "tags": [
+    "Game jam"
+  ],
+  "cover": "cabinet/cover.png"
+}
